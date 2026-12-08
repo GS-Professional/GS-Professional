@@ -18,12 +18,12 @@ I am interested in software engineering, artificial intelligence, and the inters
 
 ## Education
 
-| Degree | Institution | Duration |
-| :--- | :--- | :--- |
-| M.Tech | National Institute of Technology Karnataka (NIT Surathkal) | 2026–2028 (expected) |
-| B.Tech | Indian Institute of Technology (ISM) Dhanbad | 2021–2025 |
+| Degree | Specialization | Institution | Duration |
+| :--- | :--- | :--- | :--- |
+| M.Tech | Computational and Data Science | National Institute of Technology Karnataka (NIT Surathkal) | 2026–2028 (expected) |
+| B.Tech | Electronics and Communication Engineering | Indian Institute of Technology (ISM) Dhanbad | 2021–2025 |
 
-<!-- EDIT: Add your exact degree specializations, relevant coursework, or academic achievements if you wish. -->
+<!-- EDIT: Add relevant coursework or academic achievements if you wish. -->
 
 ## Technical Interests
 
