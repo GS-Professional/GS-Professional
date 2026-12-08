@@ -103,9 +103,3 @@ OPTIONAL SECTIONS — remove the surrounding comment markers once you have fille
 
 Only add links you intend to make public. Avoid including personal contact details.
 -->
-
----
-
-<p align="center">
-  <a href="https://github.com/GS-Professional?tab=repositories">Explore my repositories</a>
-</p>
